@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Model weights, checkpoints & embeddings
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.h5
+*.onnx
+
+# Logs, data & run outputs
+*.log
+*.jsonl
+*.csv
+*.parquet
+wandb/
+datasets_cache/
+runs/
+exports/
+evals/
+stage3/
+trajectories/
+.env
+.DS_Store

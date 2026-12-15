@@ -1,0 +1,14 @@
+model_name_or_path: /workspace/users/luozihuan/data/ms/ms_qwen3.5/runs/qwen35_20261010_062546/stage1_merged
+adapter_name_or_path: /workspace/users/luozihuan/data/ms/ms_qwen35_static_replay/runs/fullrank_sasrec_own_state_4tok_s42/stage3
+template: qwen35_non_thinking
+finetuning_type: lora
+export_dir: /workspace/users/luozihuan/data/ms/ms_qwen35_static_replay/runs/fullrank_sasrec_own_state_4tok_s42/stage3_merged
+export_size: 4
+export_device: cpu
+infer_dtype: bfloat16
+export_legacy_format: false
+export_seed: 42
+collab_proj_arch: linear_ln_rms_4tok
+replay_query_token: true
+new_special_tokens: <|query_emb|>
+recommendation_query_anchor: step3_item_name_end
